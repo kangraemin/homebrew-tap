@@ -1,13 +1,13 @@
 cask "claude-inspector" do
-  version "1.2.1"
+  version "1.2.2"
 
   on_arm do
     url "https://github.com/kangraemin/claude-inspector/releases/download/v#{version}/Claude-Inspector-#{version}-arm64.dmg"
-    sha256 "b687d9f47648f381beea1d89b84bf7039841c03ae0e6e4bf982ba469d6893beb"
+    sha256 "0fdaeedeaa900abdd7d5fdf2b9d3deee94ca261c53f7f16c22e1c6fa187774fc"
   end
   on_intel do
     url "https://github.com/kangraemin/claude-inspector/releases/download/v#{version}/Claude-Inspector-#{version}-x64.dmg"
-    sha256 "ae266957dc9633b1ab69d1b61fb4c25c3bbaff4c28c52f9a3b843dcaea80daf3"
+    sha256 "f803d99e71ab8b5e1e2c96c2b44d272601f7f5897d4f45e1507ec4ede3416cc2"
   end
 
   name "Claude Inspector"
